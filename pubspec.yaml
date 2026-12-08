@@ -1,0 +1,115 @@
+name: iaomismo
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Route Animations
+  animations: ^3.0.0
+
+  # Dependency injection
+  get_it: ^9.2.1
+
+   # Svg rendering
+  flutter_svg: ^2.0.14
+
+  # Date time rendering / App localization
+  intl: ^0.20.2
+
+  # Responsive
+  device_preview: ^3.0.0
+
+  # API calls
+  dio: ^5.5.0
+  retrofit: ^4.10.0
+  json_annotation: ^4.12.0
+
+  dartz: ^0.10.1
+
+  # Routes
+  go_router: ^18.0.1
+
+  # Permission Handle
+  permission_handler: ^13.0.2
+
+  # Voice recording
+  record: ^6.0.2
+  path_provider: ^2.1.5
+
+  # On-device speech recognition (transcribes voice messages to text)
+  speech_to_text: ^7.4.0
+
+  # State management handling
+  flutter_bloc: ^9.1.1
+
+  # Value equality
+  equatable: ^2.0.7
+
+  # Storage for sensitive data
+  flutter_secure_storage: ^11.0.0
+
+  # JSON Web Key / JWT (RSA keypair generation, JWE/JWS)
+  jose: ^0.3.5+2
+
+  # WebSocket client for real-time chat
+  web_socket_channel: ^3.0.3
+
+  # URL launcher for opening external links
+  url_launcher: ^6.3.0
+
+  #Cryptography
+  cryptography: ^2.9.0
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  build_runner: ^2.6.0
+  json_serializable: ^6.14.0
+  retrofit_generator: ^10.2.0
+
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
